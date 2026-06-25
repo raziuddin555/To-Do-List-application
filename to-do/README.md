@@ -22,7 +22,7 @@ A simple React To-Do List application built using Vite.
 1. Clone the repository
 
 ```bash
-git clone https://github.com/Saad-Shams-dev/react-to-do-app.git
+git clone https://github.com/raziuddin555/To-Do-List-application
 ```
 
 2. Open project folder
